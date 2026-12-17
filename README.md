@@ -1,16 +1,33 @@
-# React + Vite
+## About the Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project displays six job cards for different companies, including Amazon, Google, Dribbble, Figma, Airbnb, and Apple.
 
-Currently, two official plugins are available:
+Instead of creating six separate components, I created **one reusable Job Card component** and passed different data to it using props.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Each card follows the same layout, but its content changes according to the props received.
 
-## React Compiler
+## Concepts Practised
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Creating reusable React components.
+- Passing data from parent to child components using props.
+- Rendering multiple cards using the JavaScript `map()` method.
+- Displaying dynamic content inside JSX.
+- Understanding how one component can be reused with different data.
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- JavaScript
+- HTML
+- CSS
+
+## What I Learned
+
+I learned how to create a reusable component and display multiple cards by passing different props to the same component, avoiding repetitive code.
+
+## Run Locally
+
+```bash
+npm install
+npm run dev
+```
